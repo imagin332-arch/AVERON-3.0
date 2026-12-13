@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "averon",
+  "version": "${version}",
+  "name": "AVERON",
+  "description": "AVERON — modular Minecraft client (ClickGUI, HUD, modules). Right Shift opens the menu.",
+  "authors": ["AVERON Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.averon.AveronClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
